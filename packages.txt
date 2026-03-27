@@ -1,0 +1,10 @@
+# =========================
+# 🧰 packages.txt (dependências do sistema)
+# =========================
+ffmpeg
+cairo
+pkg-config
+latexmk
+texlive-latex-extra
+texlive-fonts-extra
+texlive-latex-recommended
